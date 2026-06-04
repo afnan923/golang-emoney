@@ -1,0 +1,86 @@
+# Binary files
+
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+
+*.test
+
+# Output directory
+
+bin/
+dist/
+build/
+
+# Go workspace
+
+go.work.sum
+
+# Environment files
+
+.env
+.env.local
+.env.development
+.env.production
+
+# Firebase Credentials
+
+firebase-adminsdk.json
+serviceAccountKey.json
+credentials.json
+firebase-service-account.json
+
+# Logs
+
+*.log
+logs/
+
+# Redis data
+
+dump.rdb
+appendonly.aof
+
+# IDE
+
+.vscode/
+.idea/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Coverage
+
+coverage.out
+coverage.html
+
+# Temporary files
+
+tmp/
+temp/
+
+# Postman
+
+postman/*.postman_collection.json
+postman/*.postman_environment.json
+
+# Air (Hot Reload)
+
+.air.toml
+
+# Vendor (optional)
+
+# vendor/
+
+# Secrets
+
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
